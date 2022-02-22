@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier
 Donate link: https://gum.co/wpdonate/
 Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
 Requires at least: 5.0+
-Tested up to: 5.8.2
-Stable tag: 1.0.0
+Tested up to: 5.9
+Stable tag: 1.0.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Before After Image Comparison block for WordPress's block editor.
 
 == Description ==
 
-This is a Gutenberg blog plugin that allows you to easily display a comparison slider of two images. It is very easy to use and does not require any technical knowledge to the end users. 
+This is a Gutenberg blog plugin that allows you to easily display a comparison slider of two images. It is very easy to use and does not require any technical knowledge to the end users.
 
 
 **[Demos](https://bblockswp.com/demo/image-comparison/)**
@@ -29,7 +29,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 - You can change block settings from the right side settings sidebar.
 - Enjoy!
 
-* For installation help click on Installation Tab
+* For installation help click on Installation Tab.
 
 
 = Feedback =
@@ -105,11 +105,17 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.1 =
+* Performance upgrade
+
 = 1.0.0 =
 * Initial Release
 
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+* Performance upgrade
 
 = 1.0.0 =
 * Initial Release

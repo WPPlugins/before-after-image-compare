@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Before After Image Comparison
  * Description: Compare and filter between two images
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ICB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'ICB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'ICB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -43,7 +43,7 @@ class ICBImageCompare{
     protected static $_instance = null;
 
     function __construct(){
-        add_action( 'init', [$this, 'register'] );
+        add_action( 'init', [$this, 'onInit'] );
     }
 
     public static function instance(){
@@ -53,45 +53,21 @@ class ICBImageCompare{
         return self::$_instance;
     }
 
-    function register() {
-        wp_register_script( 'icb_editor_script', plugins_url( 'dist/editor.js', __FILE__ ), [ 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-rich-text' ], ICB_PLUGIN_VERSION, false ); // Backend Script
-        wp_register_style( 'icb_editor_style', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], ICB_PLUGIN_VERSION ); // Backend Style
-        wp_register_script( 'icb_script', plugins_url( 'dist/script.js', __FILE__ ), [ 'jquery' ], ICB_PLUGIN_VERSION, true ); // Frontend Script
-        wp_register_style( 'icb_style', plugins_url( 'dist/style.css', __FILE__ ), [ 'wp-editor' ], ICB_PLUGIN_VERSION ); // Frontend Style
+    function onInit() {
+        wp_register_style( 'icb-image-compare-editor-style', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], ICB_PLUGIN_VERSION ); // Backend Style
+        wp_register_style( 'icb-image-compare-style', plugins_url( 'dist/style.css', __FILE__ ), [ 'wp-editor' ], ICB_PLUGIN_VERSION ); // Frontend Style
 
-        register_block_type( 'icb/image-compare', [
-            'editor_script' => 'icb_editor_script',
-            'editor_style'  => 'icb_editor_style',
-            'script'        => 'icb_script',
-            'style'         => 'icb_style',
-            'render_callback' => [$this, 'render']
+        register_block_type( __DIR__, [
+            'editor_style'      => 'icb-image-compare-editor-style',
+            'style'             => 'icb-image-compare-style',
+            'render_callback'   => [$this, 'render']
         ] ); // Register Block
         
-        wp_set_script_translations( 'icb_editor_script', 'image-compare', plugin_dir_path( __FILE__ ) . 'languages' ); // Translate
+        wp_set_script_translations( 'icb-image-compare-editor-script', 'image-compare', plugin_dir_path( __FILE__ ) . 'languages' ); // Translate
     }
 
     function render( $attributes ){
         extract( $attributes );
-        $align = $align ?? '';
-        $cId = $cId ?? '';
-        $alignment = $alignment ?? 'center';
-        $width = $width ?? '80%';
-        $border = $border ?? array();
-        $beforeImg = $beforeImg ?? array( 'id' => NULL, 'url' => '', 'alt' => '', 'title' => '' );
-        $afterImg = $afterImg ?? array( 'id' => NULL, 'url' => '', 'alt' => '', 'title' => '' );
-        $isSwap = $isSwap ?? false;
-        $isLabel = $isLabel ?? true;
-        $beforeLabel = $beforeLabel ?? '';
-        $afterLabel = $afterLabel ?? '';
-        $labelTypo = $labelTypo ?? array( 'fontSize' => 15 );
-        $labelColors = $labelColors ?? array( 'color' => '#fff', 'bg' => '#00000080' );
-        $labelPadding = $labelPadding ?? array( 'vertical' => '10px', 'horizontal' => '15px' );
-        $isCap = $isCap ?? true;
-        $cap = $cap ?? '';
-        $capAlign = $capAlign ?? 'center';
-        $capTypo = $capTypo ?? array( 'fontSize' => 14 );
-        $capColors = $capColors ?? array( 'color' => '#333', 'bg' => '#f4f4f4' );
-        $capPadding = $capPadding ?? array( 'vertical' => '10px', 'horizontal' => '15px' );
 
         $imageCompareStyle = new ICBStyleGenerator(); // Generate Styles
         $imageCompareStyle::addStyle( "#icbImageCompare-$cId", array(
@@ -119,22 +95,22 @@ class ICBImageCompare{
                 @import url(<?php echo esc_url( $capTypo['googleFontLink'] ?? '' ); ?>);
                 <?php echo wp_kses( $imageCompareStyle::renderStyle(), array() ); ?>
             </style>
-    
+
             <div class='icbImageCompare'>
                 <div class='comparison-slider'>
                     <?php echo $isLabel && $afterLabel ? "<div class='overlay afterLabel'>". wp_kses_post( $afterLabel ) ."</div>" : ''; ?>
 
                     <?php echo $afterImg['url'] ? "<img class='afterImg' src='". esc_url( $afterImg['url'] ) ."' alt='". esc_attr( $afterImg['alt'] ) ."' />" : ''; ?>
-     
+
                     <div class='resize'>
                         <?php echo $isLabel && $afterLabel ? "<div class='overlay beforeLabel'>". wp_kses_post( $beforeLabel ) ."</div>" : ''; ?>
 
                         <?php echo $beforeImg['url'] ? "<img class='beforeImg' src='". esc_url( $beforeImg['url'] ) ."' alt='". esc_attr( $beforeImg['alt'] ) ."' />" : ''; ?>
                     </div>
-    
+
                     <div class='divider'></div>
                 </div>
-    
+
                 <?php echo $isCap && $cap ? "<div class='caption'>". wp_kses_post( $cap ) ."</div>" : ''; ?>
             </div>
         </div>
