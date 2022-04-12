@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Before After Image Comparison
  * Description: Compare and filter between two images
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ICB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
+define( 'ICB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.2' );
 define( 'ICB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -40,17 +40,8 @@ class ICBStyleGenerator {
 
 // Image Compare
 class ICBImageCompare{
-    protected static $_instance = null;
-
     function __construct(){
         add_action( 'init', [$this, 'onInit'] );
-    }
-
-    public static function instance(){
-        if( self::$_instance === null ){
-            self::$_instance = new self();
-        }
-        return self::$_instance;
     }
 
     function onInit() {
@@ -119,4 +110,4 @@ class ICBImageCompare{
         return ob_get_clean();
     } // Render
 }
-ICBImageCompare::instance();
+new ICBImageCompare;
