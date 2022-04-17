@@ -1,10 +1,10 @@
-=== Before After Image Comparison- Gutenberg Image Comparison Block ===
+=== Before After Image Comparison block - Compare and filter between two images. ===
 Contributors: abuhayat, charlescormier
 Donate link: https://gum.co/wpdonate/
 Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
 Requires at least: 5.0+
-Tested up to: 5.9.1
-Stable tag: 1.0.2
+Tested up to: 5.9.3
+Stable tag: 1.0.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -105,6 +105,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.3 =
+* Reduce PHP Code
+* Performance Improvement
+
 = 1.0.2 =
 * Reduce PHP Code
 
@@ -116,6 +120,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+* Reduce PHP Code
+* Performance Improvement
 
 = 1.0.2 =
 * Reduce PHP Code

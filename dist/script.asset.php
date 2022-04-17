@@ -1,5 +1,5 @@
 <?php
 return [
-    'dependencies' => [ 'jquery' ],
-    'version' => ICB_PLUGIN_VERSION
+	'dependencies' => [ 'wp-element', 'jquery' ],
+	'version' => ICB_PLUGIN_VERSION
 ];
