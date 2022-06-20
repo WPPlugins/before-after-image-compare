@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Before After Image Comparison - Block
  * Description: Compare and filter between two images
- * Version: 1.0.7
+ * Version: 1.0.8
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.7' );
+define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.8' );
 define( 'ICB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Image Compare
@@ -39,7 +39,7 @@ class ICBImageCompare{
 				foreach ( $blocks as $block ) {
 					if ( $block['blockName'] === 'core/block' && ! empty( $block['attrs']['ref'] ) ) {
 						if( has_block( $block_name, $block['attrs']['ref'] ) ){
-						   return true;
+						 	return true;
 						}
 					}
 				}
