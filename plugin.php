@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Before After Image Comparison - Block
  * Description: Compare and filter between two images
- * Version: 1.0.8
+ * Version: 1.0.9
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.8' );
+define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.9' );
 define( 'ICB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Image Compare
@@ -25,11 +25,10 @@ class ICBImageCompare{
 	}
 
 	function has_reusable_block( $block_name ){
-		$id = (!$id) ? get_the_ID() : $id;
-		if( $id ){
-			if ( has_block( 'block', $id ) ){
+		if( get_the_ID() ){
+			if ( has_block( 'block', get_the_ID() ) ){
 				// Check reusable blocks
-				$content = get_post_field( 'post_content', $id );
+				$content = get_post_field( 'post_content', get_the_ID() );
 				$blocks = parse_blocks( $content );
 	
 				if ( !is_array( $blocks ) || empty( $blocks ) ) {
