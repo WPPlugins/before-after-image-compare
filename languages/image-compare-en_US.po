@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Before After Image Comparison - Block 1.1.0\n"
+"Project-Id-Version: Before After Image Comparison - Block 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/before-after-image-compare\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2022-07-17T08:24:19+00:00\n"
+"POT-Creation-Date: 2022-08-18T09:16:48+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.6.0\n"
 "X-Domain: image-compare\n"
@@ -31,128 +31,128 @@ msgid "http://bplugins.com"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:5992
+#: dist/editor.js:6009
 msgid "Before Img"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:5993
+#: dist/editor.js:6010
 msgid "After Img"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6032
+#: dist/editor.js:6049
 msgid "Help"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6034
+#: dist/editor.js:6051
 msgid "Read Documentation"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6039
+#: dist/editor.js:6056
 msgid "Would you please rate us?"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6040
+#: dist/editor.js:6057
 msgid "We are new and we need your help to grow!🙏"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6046
+#: dist/editor.js:6063
 msgid "Comparison Settings"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6047
+#: dist/editor.js:6064
 msgid "Width:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6049
+#: dist/editor.js:6066
 msgid "Border:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6063
+#: dist/editor.js:6080
 msgid "Swap Images"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6067
+#: dist/editor.js:6084
 msgid "Labels Settings"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6068
+#: dist/editor.js:6085
 msgid "Show Labels"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6075
-#: dist/editor.js:6088
+#: dist/editor.js:6092
+#: dist/editor.js:6105
 msgid "Padding:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6080
+#: dist/editor.js:6097
 msgid "Caption Settings"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6081
+#: dist/editor.js:6098
 msgid "Show Caption"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6095
+#: dist/editor.js:6112
 msgid "Edit Before Image:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6096
+#: dist/editor.js:6113
 msgid "Edit After Image:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6099
+#: dist/editor.js:6116
 msgid "Image Comparison in left"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6100
+#: dist/editor.js:6117
 msgid "Image Comparison in center"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6101
+#: dist/editor.js:6118
 msgid "Image Comparison in right"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6247
+#: dist/editor.js:6264
 msgid "After image label"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6252
+#: dist/editor.js:6269
 msgid "Before image label"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6266
+#: dist/editor.js:6283
 msgid " Before Image:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6275
+#: dist/editor.js:6292
 msgid " After Image:"
 msgstr ""
 
 #: dist/editor.js:1
-#: dist/editor.js:6280
+#: dist/editor.js:6297
 msgid "Caption of the image compare"
 msgstr ""
 
