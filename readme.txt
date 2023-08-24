@@ -1,10 +1,10 @@
 === Before After Image Comparison - Image comparison for WordPress ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
+Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.0.1
-Stable tag: 1.1.2
+Requires at least: 5.3+
+Tested up to: 6.3
+Stable tag: 1.1.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Before After Image Comparison block for WordPress's block editor.
 
 == Description ==
 
-This is a Gutenberg blog plugin that allows you to easily display a comparison slider of two images. It is very easy to use and does not require any technical knowledge to the end users.
+This is a Gutenberg blog plugin that allows you to easily display a comparison slider of two images. It is very easy to use and does not require any technical knowledge from the end users.
 
 
 **[Demos](https://bblockswp.com/demo/image-comparison/)**
@@ -24,9 +24,9 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 
 = How to use =
-- First install the Image Compare block plugin
-- Add the Image Compare block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Image Compare block plugin
+- Add the Image Compare block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For installation help click on Installation Tab.
@@ -43,15 +43,15 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 = ⭐ Check out our other WordPress Plugins- =
 
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
 
-🔥 **[PDF Poster](http://pdfposter.com/)** – A fully-featured PDF Viewer Plugin for WordPress.
+🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
 
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
 
 == Installation ==
@@ -76,7 +76,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 = Is Image Compare block free? =
 
-Yes, Image Compare block is a free Gutenberg block plugin.
+Yes, the Image Compare block is a free Gutenberg block plugin.
 
 = Does it work with any WordPress theme? =
 
@@ -105,11 +105,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.3 =
+* Reduce assets loads.
+
 = 1.1.2 =
-* Fix css parent width.
+* Fix CSS parent width.
 
 = 1.1.1 =
-* Fix css box model not loaded.
+* Fix CSS box model not loaded.
 
 = 1.1.0 =
 * Additional class name fix.
@@ -149,11 +152,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.1.3 =
+* Reduce assets loads.
+
 = 1.1.2 =
-* Fix css parent width.
+* Fix CSS parent width.
 
 = 1.1.1 =
-* Fix css box model not loaded.
+* Fix CSS box model not loaded.
 
 = 1.1.0 =
 * Additional class name fix.

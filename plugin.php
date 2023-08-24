@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Before After Image Comparison - Block
  * Description: Compare and filter between two images
- * Version: 1.1.2
+ * Version: 1.1.3
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.2' );
+define( 'ICB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.3' );
 define( 'ICB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Image Compare
@@ -25,7 +25,7 @@ class ICBImageCompare{
 
 	function onInit() {
 		wp_register_style( 'icb-image-compare-editor-style', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], ICB_PLUGIN_VERSION ); // Backend Style
-		wp_register_style( 'icb-image-compare-style', plugins_url( 'dist/style.css', __FILE__ ), [ 'wp-editor' ], ICB_PLUGIN_VERSION ); // Frontend Style
+		wp_register_style( 'icb-image-compare-style', plugins_url( 'dist/style.css', __FILE__ ), [], ICB_PLUGIN_VERSION ); // Frontend Style
 
 		register_block_type( __DIR__, [
 			'editor_style'		=> 'icb-image-compare-editor-style',

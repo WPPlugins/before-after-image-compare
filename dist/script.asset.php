@@ -1,5 +1,5 @@
 <?php
 return [
-	'dependencies' => [ 'wp-block-editor', 'wp-element', 'jquery' ],
+	'dependencies' => [ 'react', 'react-dom', 'jquery' ],
 	'version' => ICB_PLUGIN_VERSION
 ];
