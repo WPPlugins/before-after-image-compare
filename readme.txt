@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
 Requires at least: 5.3+
-Tested up to: 6.3
-Stable tag: 1.1.3
+Tested up to: 6.3.1
+Stable tag: 1.1.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -105,8 +105,11 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.4 =
+* Fix issue.
+
 = 1.1.3 =
-* Reduce assets loads.
+* Reduce asset loads.
 
 = 1.1.2 =
 * Fix CSS parent width.
@@ -118,7 +121,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Additional class name fix.
 
 = 1.0.9 =
-* Fix post id error.
+* Fix post ID error.
 
 = 1.0.8 =
 * Backend UI Change
@@ -152,8 +155,11 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.1.4 =
+* Fix issue.
+
 = 1.1.3 =
-* Reduce assets loads.
+* Reduce asset loads.
 
 = 1.1.2 =
 * Fix CSS parent width.
@@ -165,7 +171,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Additional class name fix.
 
 = 1.0.9 =
-* Fix post id error.
+* Fix post ID error.
 
 = 1.0.8 =
 * Backend UI Change
