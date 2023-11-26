@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
 Requires at least: 5.3+
-Tested up to: 6.3.1
-Stable tag: 1.1.4
+Tested up to: 6.4.1
+Stable tag: 1.1.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -33,7 +33,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 
 = Feedback =
-- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us]hare your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -105,6 +105,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.5 =
+* Fix after-label issue.
+
 = 1.1.4 =
 * Fix issue.
 
@@ -154,6 +157,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.5 =
+* Fix after-label issue.
 
 = 1.1.4 =
 * Fix issue.
