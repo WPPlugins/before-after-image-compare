@@ -1,10 +1,10 @@
 === Before After Image Comparison - Image comparison for WordPress ===
-Contributors: abuhayat, charlescormier
+Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: block, compare, image compare, image comparison, image slider, image filter, Gutenberg block
-Requires at least: 5.3+
-Tested up to: 6.4.1
-Stable tag: 1.1.5
+Tags: block, image compare, image slider, image filter, Gutenberg block
+Requires at least: 6.2+
+Tested up to: 6.5.2
+Stable tag: 1.1.6
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -33,15 +33,15 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 
 = Feedback =
-- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us]hare your feedback with us](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
-= ⭐ Check out the Parent Plugin of this plugin- =
+### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
 
 
-= ⭐ Check out our other WordPress Plugins- =
+### ⭐ Check out our other WordPress Plugins-
 
 🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
@@ -49,9 +49,11 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embeder Plugin.
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
 
 == Installation ==
@@ -105,6 +107,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.6 - 25 Nov, 2023 =
+* Fix the window resize issue.
+
 = 1.1.5 =
 * Fix after-label issue.
 
@@ -157,6 +162,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.6 - 25 Nov, 2023 =
+* Fix the window resize issue.
 
 = 1.1.5 =
 * Fix after-label issue.
