@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, image compare, image comparison, image filter, before and after image
 Requires at least: 6.5+
 Tested up to: 6.8
-Stable tag: 1.1.10
+Stable tag: 1.1.11
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html 
@@ -125,6 +125,8 @@ You can use unlimited times as you want.
 
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/image-compare/)
 
+= Where do I report security bugs found in this plugin? =
+Please report security bugs found in the source code of the Before After Image Comparison – Image comparison for WP plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9e5fc6a0-951a-43ea-82ff-aa51f89c9d7b). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
 
 == Screenshots ==
 
@@ -135,6 +137,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.11 - 7 Sep 2025 =
+* Added Pricing page in the Dashboard.
 
 = 1.1.10 - 6 Aug, 2025 =
 * Update free SDK
