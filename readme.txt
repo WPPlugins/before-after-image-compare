@@ -1,19 +1,19 @@
-=== Before After Image Comparison - Image comparison for WordPress ===
+=== Before After Image Comparison – Visual Comparison for Two Images ===
 Contributors: bplugins, abuhayat, charlescormier, muradwahid, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, image compare, image comparison, image filter, before and after image
 Requires at least: 6.5+
 Tested up to: 6.8
-Stable tag: 1.1.9
+Stable tag: 1.1.10
 Requires PHP: 7.1
 License: GPLv3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+License URI: http://www.gnu.org/licenses/gpl-3.0.html 
 
-Easily showcase visual differences between two images with an interactive before-and-after slider
+Easily showcase visual differences between two images with an interactive before-and-after slider – no coding required!
 
 == Description ==
 
-Easily showcase visual differences between two images with an interactive before-and-after.
+Easily showcase visual differences between two images with an interactive before-and-after slider—no coding required!
 
 Effortlessly create engaging visual comparisons on your WordPress site using the Before & After Image Comparison Block. This lightweight, SEO-friendly Gutenberg plugin lets you add a responsive slider to posts, pages, or portfolios, making it perfect for highlighting transformations, product comparisons, renovations, or photo edits. Simply drag and drop your images, adjust the slider, and publish—no technical skills needed. Ideal for photographers, designers, real estate agents, and content creators who want to tell compelling visual stories and boost audience engagement.
 
@@ -135,6 +135,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.10 - 6 Aug, 2025 =
+* Update free SDK
 
 = 1.1.9 - 15 March, 2025 =
 * Added slider theme
