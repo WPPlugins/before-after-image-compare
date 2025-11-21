@@ -1,168 +1,83 @@
-# Copyright (C) 2023 bPlugins LLC
+# Copyright (C) 2025 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Before After Image Comparison - Block 1.1.6\n"
+"Project-Id-Version: Before After Image Comparison - Block 1.1.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/before-after-image-compare\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-11-26T04:07:54+00:00\n"
+"POT-Creation-Date: 2025-03-08T06:00:27+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.8.1\n"
+"X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: image-compare\n"
 
 #. Plugin Name of the plugin
+#: D:\wp\websites\muradwahid\app\public\wp-content\plugins\before-after-image-compare\plugin.php
 msgid "Before After Image Comparison - Block"
 msgstr ""
 
 #. Description of the plugin
+#: D:\wp\websites\muradwahid\app\public\wp-content\plugins\before-after-image-compare\plugin.php
 msgid "Compare and filter between two images"
 msgstr ""
 
 #. Author of the plugin
-msgid "bPlugins LLC"
+#: D:\wp\websites\muradwahid\app\public\wp-content\plugins\before-after-image-compare\plugin.php
+msgid "bPlugins"
 msgstr ""
 
 #. Author URI of the plugin
-msgid "http://bplugins.com"
+#: D:\wp\websites\muradwahid\app\public\wp-content\plugins\before-after-image-compare\plugin.php
+msgid "https://bplugins.com"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:9969
+#: build/view.js:1
 msgid "Before Img"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:9970
+#: build/view.js:1
 msgid "After Img"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:9994
-msgid "Comparison Settings"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:9995
-msgid "Width:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:9997
-msgid "Border:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10001
-#: dist/editor.js:10007
-msgid "Enter Image URL"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10013
-msgid "Swap Images"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10017
-msgid "Labels Settings"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10018
-msgid "Show Labels"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10025
-#: dist/editor.js:10038
-msgid "Padding:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10030
-msgid "Caption Settings"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10031
-msgid "Show Caption"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10045
-msgid "Edit Before Image:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10046
-msgid "Edit After Image:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10049
-msgid "Image Comparison in left"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10050
-msgid "Image Comparison in center"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10051
-msgid "Image Comparison in right"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10357
-msgid "After image label"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10362
-msgid "Before image label"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10376
-msgid " Before Image:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10385
-msgid " After Image:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:10390
-msgid "Caption of the image compare"
-msgstr ""
-
-#: block.json
+#: build/block.json
 msgctxt "block title"
 msgid "Image Compare"
 msgstr ""
 
-#: block.json
+#: build/block.json
 msgctxt "block description"
 msgid "Compare and filter between two images."
 msgstr ""
 
-#: block.json
+#: build/block.json
 msgctxt "block keyword"
-msgid "image slider"
+msgid "image comparison"
 msgstr ""
 
-#: block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "image compare"
 msgstr ""
 
-#: block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "image filter"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "visual comparison"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "before and after image"
+msgstr ""
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "beaf"
 msgstr ""

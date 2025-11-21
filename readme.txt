@@ -1,10 +1,10 @@
 === Before After Image Comparison - Image comparison for WordPress ===
-Contributors: bplugins, abuhayat, charlescormier
+Contributors: bplugins, abuhayat, charlescormier, muradwahid, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: block, image compare, image slider, image filter, Gutenberg block
-Requires at least: 6.2+
-Tested up to: 6.5.2
-Stable tag: 1.1.6
+Tags: block, image compare, image comparison, image filter, before and after image
+Requires at least: 6.5+
+Tested up to: 6.7.2
+Stable tag: 1.1.7
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -20,10 +20,28 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 
 = Features =
-- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+- **Orientation**: Choose between horizontal and vertical image comparison slider.
+- **Custom Labels**: Add custom before/after labels to clearly indicate the comparison.
+- **Adjustable Slider**: Drag the slider handle to compare images.
+- **Caption Support**: Add descriptive captions below the comparison.
+- **Custom Colors**: Customize colors for labels.
+
+= Premium Features of image slider =
+- **Label Position**: Customize the label position to suit your needs.
+- **Line Shape**: Customize the line shape for a unique and eye-catching design.
+- **Default Offset**: Adjusts the initial position of the slider.
+- **Move Slider On Click**: Enable the option to move the slider when the user clicks on it.
+- **Move Slider On Mouse Over**: Enable the option to move the slider when the mouse hover over it.
+- **Auto Slide**: Activate automatic sliding on the compare images.
+- **Auto Slide Speed**: Set the speed of the auto moving slider.
+- **Stop Slider On Mouse Over**: Pause the sliding movement when the mouse is over the images.
+- **Line Size**: Adjust the line size to your preferred thickness.
+- **Line Color**: Choose a desired color for the line.
+- **Handler Color**: Choose a desired color for the handler.
+- **Icon Color**: Select the icon color from the options provided to match your design.
 
 
-= How to use =
+= How to use beaf =
 - First, install the Image Compare block plugin
 - Add the Image Compare block from the block category called "Widgets" in the Gutenberg editor.
 - You can change block settings from the right-side settings sidebar.
@@ -32,7 +50,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 * For installation help click on Installation Tab.
 
 
-= Feedback =
+= Feedbacks on before after image =
 - Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
@@ -49,7 +67,7 @@ This is a Gutenberg blog plugin that allows you to easily display a comparison s
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embeder Plugin.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embedder Plugin.
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
@@ -107,61 +125,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
-= 1.1.6 - 25 Nov, 2023 =
-* Fix the window resize issue.
-
-= 1.1.5 =
-* Fix after-label issue.
-
-= 1.1.4 =
-* Fix issue.
-
-= 1.1.3 =
-* Reduce asset loads.
-
-= 1.1.2 =
-* Fix CSS parent width.
-
-= 1.1.1 =
-* Fix CSS box model not loaded.
-
-= 1.1.0 =
-* Additional class name fix.
-
-= 1.0.9 =
-* Fix post ID error.
-
-= 1.0.8 =
-* Backend UI Change
-
-= 1.0.7 =
-* Add translate feature.
-* Theme Color Support.
-
-= 1.0.6 =
-* Image Compare Init Problem fix
-
-= 1.0.5 =
-* CSS font family fix.
-
-= 1.0.4 =
-* Fix HTML Render
-
-= 1.0.3 =
-* Reduce PHP Code
-* Performance Improvement
-
-= 1.0.2 =
-* Reduce PHP Code
-
-= 1.0.1 =
-* Performance upgrade
-
-= 1.0.0 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 1.1.7 - 13 May, 2024 =
+* Not load assets if not used block.
 
 = 1.1.6 - 25 Nov, 2023 =
 * Fix the window resize issue.
@@ -214,4 +179,4 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Performance upgrade
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.
