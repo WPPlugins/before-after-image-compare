@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, image compare, image comparison, image filter, before and after image
 Requires at least: 6.5+
 Tested up to: 6.8
-Stable tag: 1.1.11
+Stable tag: 1.1.12
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html 
@@ -137,6 +137,9 @@ Please report security bugs found in the source code of the Before After Image C
 
 
 == Changelog ==
+
+= 1.1.12 - 21 Nov 2025 =
+* Fixed premium conflict.
 
 = 1.1.11 - 7 Sep 2025 =
 * Added Pricing page in the Dashboard.
