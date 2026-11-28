@@ -1,8 +1,9 @@
 {
   "apiVersion": 3,
   "name": "icb/image-compare",
-  "title": "Image Compare",
-  "description": "Compare and filter between two images.",
+  "version": "1.1.22",
+  "title": "Before After Comparison",
+  "description": "Compare and filter between two media.",
   "category": "widgets",
   "keywords": [
     "image comparison",
@@ -12,7 +13,10 @@
     "before and after image",
     "beaf",
     "before after",
-    "before after image"
+    "before after image",
+    "Before After Comparison",
+    "video comparison",
+    "slider"
   ],
   "textdomain": "image-compare",
   "attributes": {
@@ -306,6 +310,80 @@
           "caption": "Before After Image Caption"
         }
       ]
+    },
+    "video": {
+      "type": "object",
+      "default": {
+        "beforeVideo": {
+          "url": ""
+        },
+        "afterVideo": {
+          "url": ""
+        },
+        "beforeLabel": "Before Label",
+        "afterLabel": "After Label",
+        "caption": "Before After Video Caption"
+      }
+    },
+    "videoSlider": {
+      "type": "array",
+      "default": [
+        {
+          "beforeVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-clrs.mp4"
+            },
+            "beforeLabel": "Before Label"
+          },
+          "afterVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-bw.mp4"
+            },
+            "afterLabel": "After Label"
+          },
+          "caption": "Before After Video Caption"
+        },
+        {
+          "beforeVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-clrs.mp4"
+            },
+            "beforeLabel": "Before Label"
+          },
+          "afterVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-bw.mp4"
+            },
+            "afterLabel": "After Label"
+          },
+          "caption": "Before After Video Caption"
+        },
+        {
+          "beforeVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-clrs.mp4"
+            },
+            "beforeLabel": "Before Label"
+          },
+          "afterVideo": {
+            "video": {
+              "url": "https://cdn.jsdelivr.net/gh/bPlugins/bPlugins-media/big-bug-bunny-bw.mp4"
+            },
+            "afterLabel": "After Label"
+          },
+          "caption": "Before After Video Caption"
+        }
+      ]
+    },
+    "videoOptions": {
+      "type": "object",
+      "default": {
+        "autoPlay": true,
+        "loop": true,
+        "muted": true,
+        "controls": false,
+        "playsInline": true
+      }
     }
   },
   "supports": {

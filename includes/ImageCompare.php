@@ -3,7 +3,6 @@
 class ImageCompare {
 
 	public function __construct(){
-		add_action( 'init', [$this, 'icbChecker'] );
 		add_action( 'admin_menu', [$this, 'adminMenu'] );
 		add_action( 'admin_enqueue_scripts', [$this, 'adminEnqueueScripts'] );
 	}
@@ -40,16 +39,16 @@ class ImageCompare {
 					"version" => BAICB_PLUGIN_VERSION,
 					"logo"	=> 'https://ps.w.org/before-after-image-compare/assets/icon-128x128.png?rev=3193735',
 					"isPremium" => icbImageCompareChecker(),
-					"nonce" => wp_create_nonce("wp_ajax")
+					"nonce" => wp_create_nonce("wp_ajax"),
+					"hasPro"=> BAICB_HAS_PRO,
+					'licenseActiveNonce' => wp_create_nonce("baicbLicenseActivation"),
+					'adminUrl' => admin_url()
 				];
 
 				?>
 				<div id="icbAdminDashboard"  data-dashboard="<?php echo esc_attr( wp_json_encode( $dashboardData )  ); ?>">
 				</div>
 				<?php
-			}
-			public function icbChecker(){
-				wp_add_inline_script( 'icb-image-compare-editor-script', "const icbImageCompareChecker=". wp_json_encode(icbImageCompareChecker()),'before');
 			}
 }
 
